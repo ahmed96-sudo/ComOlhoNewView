@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Com olho</title>
+    <link rel="stylesheet" href="../static/css/page.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="../static/js/page.js"></script>
+    
+    <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+    <!-- <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        clifford: '#da373d',
+                    }
+                }
+            }
+        }
+    </script> -->
+    <!-- <style type="text/tailwindcss">
+        @theme {
+        --color-clifford: #da373d;
+        }
+    </style> -->
+</head>
+
+<body>
+    <div class="min-h-screen bg-[#e8e4d0] font-sans select-none" onmousemove="handleMouseMove()" onmouseup="handleMouseUp()" onmouseleave="handleMouseUp()">
+        <!-- Navigation Bar -->
+        <nav class="border-b border-[#eeeeec] bg-[#eeeeec] px-6 py-4">
+            <div class="flex items-center justify-between">
+                <!-- Left Side -->
+                <div class="flex items-center gap-8">
+                    <!-- Logo -->
+                    <div className="flex flex-col items-center font-bold text-[#1a1a1a] ml-5">
+                        <img src="../static/images/large - Copy (2)-c.avif" alt="Com Olho Logo" className='w-[60px]' />
+                        <div>Com Olho</div>
+                    </div>
+                </div>
+                <!-- Right Side -->
+                <div class="flex items-center gap-4">
+                    <button class="bg-[#f59e0b] hover:bg-[#d97706] text-[#1a1a1a] font-semibold rounded-lg px-4 py-2 cursor-pointer" onclick="(e)=>{e.preventDefault();}">
+                        Unlock New Programs
+                    </button>
+                    <button onclick="openSearch()" class="text-[#3a3a3a] hover:text-[#1a1a1a] hover:drop-shadow-sm cursor-pointer">
+                        <i data-lucide="search"></i>
+                    </button>
+                    <button class="relative text-[#3a3a3a] hover:text-[#1a1a1a] cursor-pointer hover:drop-shadow-sm logout-button">
+                        <i data-lucide="log-out"></i>
+                        <span class='text-hover-logout hidden'>Sign Out</span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+        <!-- Main Content Area -->
+        <div></div>
+        <!-- Right Sidebar Drawer -->
+        <div></div>
+        <!-- Start JS code from nextjs -->
+        <!-- Overlay (hidden by default) -->
+        <div id="overlay" class="fixed inset-0 bg-black/30 z-[1500] hidden"></div>
+
+    </div>
+    <!-- <h1 class="text-[red] text-center">Hello {{ name }}!</h1>
+
+    {% if items %}
+    <ul>
+        {% for item in items %}
+        <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+    {% else %}
+    <p>No items found.</p>
+    {% endif %} -->
+    {% block body %} {% endblock body %}
+    <!-- Production version of Lucide -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
